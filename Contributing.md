@@ -2,15 +2,12 @@
 
 ## Naming Conventions
 
-Please refer to this [link](http://www.php-fig.org/psr/psr-1/)
+Please refer to PSR
 
-1. Files MUST use only <?php and <?= tags.
-2. Files MUST use only UTF-8 without BOM for PHP code.
-3. Files SHOULD either declare symbols (classes, functions, constants, etc.) or cause side-effects (e.g. generate output, change .ini settings, etc.) but SHOULD NOT do both.
-4. Namespaces and classes MUST follow an "autoloading" PSR: [PSR-0, PSR-4].
-5. Class names MUST be declared in StudlyCaps.
-6. Class constants MUST be declared in all upper case with underscore separators.
-7. Method names MUST be declared in camelCase.
+1. [PSR0](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md)
+2. [PSR1](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md)
+3. [PSR2](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md)
+4. [PSR3](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-4-autoloader.md)
 
 ## Reporting Issues
 A great way to contribute to the project is to send a detailed report when you encounter an issue. We always appreciate a well-written, thorough bug report, and will thank you for it!
